@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use expguard, please cite it."
+title: "expguard"
+authors:
+  - family-names: "Thomas"
+    given-names: "Arun"
+version: "0.1.0"
+date-released: "2026-01-25"
+license: "MIT"
