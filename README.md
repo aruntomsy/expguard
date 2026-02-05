@@ -1,5 +1,7 @@
 # expguard
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18490952.svg)](https://doi.org/10.5281/zenodo.18490952)
+
 expguard is an open-source **diagnostic framework** for detecting silent failures in online experiments,
 particularly in complex marketplace and machine-learning–driven systems.
 
